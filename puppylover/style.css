@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  overflow-x: hidden;
+}
+.BG{
+    background-color:#1B4F63 ;
+    text-align: center;
+    font-size:50px;
+    padding: 20px 0;
+    color: #ffffff;
+    width:100%;
+}
+.image-1{
+    width: 100%;
+    
+}
+.image1{
+    width: 300px;
+    margin: 10px auto;
+    animation: float 3s ease-in-out infinite;
+}
+#missing{
+  /* width: 295px; */
+    height: 290px;
+    background-color:#E74C3C ;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 50px;
+    display: none;
+}
+.more_puppy{
+    text-align: center;
+    font-size: 50px;
+    margin: 10px 0;
+    color: #1B4F63;
+}
+.img1{
+    width: 100%;
+    margin: 5px;
+    animation: float 3s ease-in-out infinite;
+}
+@media (min-width: 600px) {
+     #missing{
+    display: block;
+  }
+  .images{
+    display:flex;
+     justify-content:space-around; 
+       align-items: center; 
+        gap: 20px;                  
+       text-align: center;
+    margin: 20px ;
+  }
+  .images-2{
+    display: flex;
+    margin: 20px;
+  }
+  #img4{
+    margin-left: 50px;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .bg1{
+    background-color:#1B4F63 ;
+    text-align: center;
+    font-size:30px;
+    padding: 20px 0;
+    color: #ffffff;
+    width:100%;
+}
+.image-1 img{
+    width:100%;
+} 
+.images{
+    margin: auto;
+}.images div p{
+    display: none;
+} */
+/* @media(Min-width=540){
+.images div p{
+    font-size: 50px;
+     padding:50px;
+}
+#missing{
+  width: 295px;
+    height: 290px;
+    background-color:#E74C3C ;
+}
+.images{
+    width: 80%;
+    margin:30px auto;
+    display: flex;
+}
+.image1{
+    padding: 20px;
+}
+.more_puppy{
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+    margin: 10px;
+} 
+.images-2{
+    width: 80%;
+    display: flex;
+    margin: 20px auto ;
+}
+#img4,#img3{
+    width: 100%;
+}
+} */
+
+
+
+
+/* .images div p{
+    font-size: 50px;
+     padding:50px;
+}
+#missing{
+  width: 295px;
+    height: 290px;
+    background-color:#E74C3C ;
+}
+.images{
+    width: 80%;
+    margin:30px auto;
+    display: flex;
+}
+.image1{
+    padding: 20px;
+}
+.more_puppy{
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+    margin: 10px;
+} 
+.images-2{
+    width: 80%;
+    display: flex;
+    margin: 20px auto ;
+}
+#img4,#img3{
+    width: 100%;
+} */
